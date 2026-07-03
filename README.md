@@ -182,4 +182,4 @@ jupyter notebook notebooks/01_data_acquisition_and_setup.ipynb
 Run notebooks 01 → 05 in order; each one reads the previous notebook's output from `data/processed/`.
 
 ## Author
-[Your Name] — [LinkedIn] · [Portfolio]
+**Megha Kelvi** — aspiring data analyst, focused on turning raw data into decisions through analytics, visualization, and applied ML.
