@@ -174,7 +174,7 @@ Retail-Marketing-Analysis/
 
 ## How to Run
 ```bash
-git clone https://github.com/<your-username>/Retail-Marketing-Analysis.git
+git clone https://github.com/meghakelvi11/Retail-Marketing-Analysis.git
 cd Retail-Marketing-Analysis
 pip install -r requirements.txt
 jupyter notebook notebooks/01_data_acquisition_and_setup.ipynb
